@@ -206,7 +206,7 @@ Os miniprojetos e o projeto final podem ser individuais ou em dupla. As datas e 
 
 Combine um método clássico ou geométrico com uma técnica de aprendizagem profunda. Utilize dados reais, obtidos por captura própria ou em conjunto público, e apresente uma implementação funcional com avaliação quantitativa.
 
-| Etapa | Evidência solicitada | Pontos |
+| Etapa estimada| Evidência solicitada | Pontos |
 |---|---|---:|
 | Aula 14 · Primeiro ponto de controle | Proposta detalhada de 3 a 5 páginas | 5 |
 | Aula 23 · Segundo ponto de controle | Progresso e resultados preliminares | 5 |
@@ -214,17 +214,6 @@ Combine um método clássico ou geométrico com uma técnica de aprendizagem pro
 | Aula 32 · Relatório | PDF de 12 a 20 páginas no formato IEEE ICCV, com métricas, discussão e conclusões | 10 |
 | Aula 32 · Defesa | Apresentação, demonstração e arguição técnica, com slides em PDF ou PPTX | 12 |
 | **Total** | **10 pontos de acompanhamento e 32 de entrega final** | **42** |
-
-#### Temas propostos no Aprender 3
-
-| Proposta | Métodos em comparação | Pergunta para orientar o experimento |
-|---|---|---|
-| 04 · Profundidade | Estimativa monocular neural e estéreo geométrico | Como alinhar as escalas sem usar o conjunto de teste para ajustar o modelo? |
-| 05 · Explicabilidade | Grad-CAM em redes convolucionais e mapas de atenção em Vision Transformers | O que ocorre com a predição quando se ocultam as regiões destacadas? |
-| 06 · Homografia | SIFT ou ORB e SuperPoint | Como variam o erro de reprojeção e a taxa de correspondências válidas com a mudança de perspectiva? |
-| 07 · Anomalias em vídeo | Autoencodificador convolucional e subtração de fundo | Quantos falsos alarmes surgem por hora após uma mudança de iluminação? |
-| 08 · Busca por similaridade | Hash perceptual e representações vetoriais profundas | O objetivo é encontrar cópias modificadas ou imagens de conteúdo semelhante? |
-| 09 · Rastreamento | Fluxo óptico e DeepSORT | Como separar falhas de detecção de trocas de identidade após oclusões? |
 
 **Preparação para a defesa.** Identifique a origem dos dados, descreva as partições de treino, validação e teste e justifique as métricas. Apresente pelo menos um caso de falha para discussão. Registre as versões das bibliotecas e os comandos necessários para reproduzir os resultados. Observe as orientações do plano sobre autoria, uso de inteligência artificial e proteção de dados.
 
