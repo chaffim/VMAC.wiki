@@ -36,6 +36,9 @@
 
 ---
 
+
+[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
+
 ### Questões de engenharia por bloco
 
 Como estimar a distância até um objeto a partir de imagens? Com duas câmeras calibradas, podemos triangular pontos correspondentes. Com uma única câmera, podemos usar uma rede treinada para estimar profundidade. Para comparar os resultados, precisamos saber em que escala cada método opera, como obter medidas de referência e em quais cenas as estimativas falham.
@@ -53,6 +56,9 @@ Em VMAC, esse tipo de problema orienta o estudo da formação de imagens, da geo
 | [27–30](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-4) | Aprendizagem autossupervisionada, geração de imagens, campos neurais e modelos multimodais | Como avaliar um modelo quando há poucos exemplos rotulados? |
 | [31–32](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-4) | Explicabilidade, reprodutibilidade, vieses, transparência e defesa dos projetos | Em quais condições os resultados sustentam o uso do sistema? |
 
+
+[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
+
 <a name="avaliacao"></a>
 
 ### Avaliação – VMAC (FGA0261)
@@ -68,6 +74,9 @@ Em VMAC, esse tipo de problema orienta o estudo da formação de imagens, da geo
 **Aprovação.** A aprovação na disciplina exige pelo menos 50 pontos no total, frequência mínima de 75%, e, simultaneamente, 15 pontos nas listas, 16 pontos na soma dos dois miniprojetos e 25 pontos no projeto final.
 
 Os miniprojetos e o projeto final podem ser individuais ou em dupla. As datas e as instruções de cada entrega serão divulgadas por meio da página da disciplina no moodle da UnB: **Aprender3** - <https://aprender3.unb.br/>.
+
+
+[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
 
 <a name="projeto"></a>
 
@@ -88,5 +97,7 @@ Combine um método clássico ou geométrico com uma técnica de aprendizagem pro
 **Preparação para a defesa.** Identifique a origem dos dados, descreva as partições de treino, validação e teste e justifique as métricas. Apresente pelo menos um caso de falha para discussão. Registre as versões das bibliotecas e os comandos necessários para reproduzir os resultados. Observe as orientações do plano sobre autoria, uso de inteligência artificial e proteção de dados.
 
 ---
+
+[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
 
 Material revisado em 12/2016 com auxílio de ferramentas de IA.
