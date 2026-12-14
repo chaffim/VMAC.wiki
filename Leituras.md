@@ -30,10 +30,10 @@
 
 Selecione o título da aula para consultar os capítulos, os materiais de apoio e a pergunta de estudo. A numeração do *Dive into Deep Learning* (D2L) pode variar entre edições. Use o título da seção como referência.
 
- · [01–08 · Imagens](#bloco-1)
- · [09–14 · Geometria e aprendizagem clássica](#bloco-2)
- · [15–26 · Redes profundas](#bloco-3)
- · [27–32 · Modelos contemporâneos e projetos](#bloco-4)
+-  [01–08 · Imagens](#bloco-1)
+-  [09–14 · Geometria e aprendizagem clássica](#bloco-2)
+-  [15–26 · Redes profundas](#bloco-3)
+-  [27–32 · Modelos contemporâneos e projetos](#bloco-4)
 
 <a name="bloco-1"></a>
 
