@@ -42,7 +42,10 @@
 - Probabilidade e Estatística Aplicada à Engenharia
 - Programação Básica em Python
 
-[Repositório VMAC](https://github.com/chaffim/VMAC) | [Programa](#programa) | [Bibliografia](#bibliografia) | [Avaliação](#avaliacao) | [Projeto final](#projeto) | [Leituras das 32 aulas](#leituras)
+[Repositório VMAC](https://github.com/chaffim/VMAC) | [Programa](#programa) | [Bibliografia](#bibliografia) | [Avaliação](https://github.com/chaffim/VMAC/wiki/Sobre#avalia%C3%A7%C3%A3o--vmac-fga0261) | [Projeto final](https://github.com/chaffim/VMAC/wiki/Sobre#projeto-final) | [Leituras das 32 aulas](https://github.com/chaffim/VMAC/wiki/Leituras)
+
+
+ · [Início](#vmac)
 
 ---
 
@@ -65,6 +68,9 @@
   <li>Explicabilidade, reprodutibilidade, ética e avaliação de sistemas de visão.</li>
 </ol>
 
+
+ · [Início](#vmac)
+
 ---
 
 <a name="programa"></a>
@@ -85,6 +91,9 @@
   <li><strong>Aulas 28–30.</strong> Autoencodificadores variacionais, redes adversárias generativas e difusão. Campos de radiância neural e representação por gaussianas tridimensionais. Alinhamento entre imagens e linguagem com CLIP e segmentação orientada por indicações com Segment Anything.</li>
   <li><strong>Aulas 31–32.</strong> Saliência, oclusão e Grad-CAM. Calibração de confiança, robustez, vieses, equidade, privacidade e documentação de modelos e dados. Demonstração, arguição e avaliação da reprodutibilidade dos projetos finais.</li>
 </ol>
+
+
+ · [Início](#vmac)
 
 ---
 
@@ -118,6 +127,9 @@
 
 - **A. Zhang, Z. C. Lipton, M. Li e A. J. Smola**, *Dive into Deep Learning*. Cambridge University Press, 2023.  · .  
   ISBN: 9781009389433. [Português](https://pt.d2l.ai/) [Inglês](https://d2l.ai/)
+
+
+ · [Início](#vmac)
 
 ---
 
@@ -154,5 +166,7 @@
   ISBN: 9780443292385.
 
 ---
+
+ · [Início](#vmac)
 
 Material revisado em 12/2016 com auxílio de ferramentas de IA.
