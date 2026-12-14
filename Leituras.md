@@ -229,7 +229,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac)
+[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-2"></a>
 
@@ -388,7 +388,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac)
+[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-3"></a>
 
@@ -746,7 +746,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac)
+[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-4"></a>
 
