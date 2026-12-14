@@ -35,6 +35,9 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 -  [15–26 · Redes profundas](#bloco-3)
 -  [27–32 · Modelos contemporâneos e projetos](#bloco-4)
 
+
+[Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+
 <a name="bloco-1"></a>
 
 ### Bloco 1 · Formação, representação e análise de imagens
@@ -891,6 +894,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac)
+[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+
 
 Material revisado em 12/2016 com auxílio de ferramentas de IA.
