@@ -175,14 +175,14 @@ Em VMAC, esse tipo de problema orienta o estudo da formação de imagens, da geo
 
 | Aulas | Conteúdo | Questão de engenharia |
 |---|---|---|
-| [01–04](#bloco-1) | Amostragem, quantização, histogramas, óptica, sensores, cor e radiometria | Como distinguir variações de iluminação de mudanças no objeto? |
-| [05–08](#bloco-1) | Convolução, bordas, Fourier, wavelets, pirâmides, segmentação e morfologia | Como reduzir o ruído sem perder detalhes relevantes para a medição? |
-| [09–12](#bloco-2) | Homografias, calibração, incerteza, geometria epipolar, estéreo e reconstrução 3D | Como um erro de localização em pixels afeta a distância calculada? |
-| [13–14](#bloco-2) | Descritores locais, correspondência robusta, classificadores e validação cruzada | Como testar a generalização para cenas inéditas? |
-| [15–20](#bloco-3) | Retropropagação, otimização, redes convolucionais, transferência de aprendizagem e inferência em dispositivos embarcados | Qual modelo atende simultaneamente aos limites de memória, latência e erro? |
-| [21–26](#bloco-3) | Detecção, segmentação semântica, de instâncias e panóptica, pose, atenção e Transformers | Como escolher entre caixas, máscaras e pontos-chave para representar a saída? |
-| [27–30](#bloco-4) | Aprendizagem autossupervisionada, geração de imagens, campos neurais e modelos multimodais | Como avaliar um modelo quando há poucos exemplos rotulados? |
-| [31–32](#bloco-4) | Explicabilidade, reprodutibilidade, vieses, transparência e defesa dos projetos | Em quais condições os resultados sustentam o uso do sistema? |
+| [01–04](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-1) | Amostragem, quantização, histogramas, óptica, sensores, cor e radiometria | Como distinguir variações de iluminação de mudanças no objeto? |
+| [05–08](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-1) | Convolução, bordas, Fourier, wavelets, pirâmides, segmentação e morfologia | Como reduzir o ruído sem perder detalhes relevantes para a medição? |
+| [09–12](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-1) | Homografias, calibração, incerteza, geometria epipolar, estéreo e reconstrução 3D | Como um erro de localização em pixels afeta a distância calculada? |
+| [13–14](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-2) | Descritores locais, correspondência robusta, classificadores e validação cruzada | Como testar a generalização para cenas inéditas? |
+| [15–20](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-3) | Retropropagação, otimização, redes convolucionais, transferência de aprendizagem e inferência em dispositivos embarcados | Qual modelo atende simultaneamente aos limites de memória, latência e erro? |
+| [21–26](https://github.com/chaffim/VMAC/wiki/Leiturasbloco-3) | Detecção, segmentação semântica, de instâncias e panóptica, pose, atenção e Transformers | Como escolher entre caixas, máscaras e pontos-chave para representar a saída? |
+| [27–30](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-4) | Aprendizagem autossupervisionada, geração de imagens, campos neurais e modelos multimodais | Como avaliar um modelo quando há poucos exemplos rotulados? |
+| [31–32](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-4) | Explicabilidade, reprodutibilidade, vieses, transparência e defesa dos projetos | Em quais condições os resultados sustentam o uso do sistema? |
 
 <a name="avaliacao"></a>
 
