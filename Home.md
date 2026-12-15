@@ -1,3 +1,4 @@
+<a id="unb"></a>
 ![VMAC — Visão de Máquina e Aprendizagem Computacional](https://github.com/chaffim/VMAC/blob/main/logos/logo_VMAC_Prof_Marcus_Chaffim_web_256cores.png?raw=true)
 
 # VMAC
@@ -45,7 +46,7 @@
 [Repositório VMAC](https://github.com/chaffim/VMAC) | [Programa](#programa) | [Bibliografia](#bibliografia) | [Avaliação](https://github.com/chaffim/VMAC/wiki/Sobre#avalia%C3%A7%C3%A3o--vmac-fga0261) | [Projeto final](https://github.com/chaffim/VMAC/wiki/Sobre#projeto-final) | [Leituras das 32 aulas](https://github.com/chaffim/VMAC/wiki/Leituras)
 
 
- · [Início](#vmac)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -69,7 +70,7 @@
 </ol>
 
 
- · [Início](#vmac)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -93,7 +94,7 @@
 </ol>
 
 
- · [Início](#vmac)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -129,7 +130,7 @@
   ISBN: 9781009389433. [Português](https://pt.d2l.ai/) [Inglês](https://d2l.ai/)
 
 
- · [Início](#vmac)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -167,6 +168,6 @@
 
 ---
 
- · [Início](#vmac)
+[[ ↑ Topo ](#unb)]
 
 Material revisado em 12/2016 com auxílio de ferramentas de IA.
