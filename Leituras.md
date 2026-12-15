@@ -1,3 +1,4 @@
+<a id="unb"></a>
 ![VMAC — Visão de Máquina e Aprendizagem Computacional](https://github.com/chaffim/VMAC/blob/main/logos/logo_VMAC_Prof_Marcus_Chaffim_web_256cores.png?raw=true)
 
 # VMAC
@@ -36,7 +37,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 -  [27–32 · Modelos contemporâneos e projetos](#bloco-4)
 
 
-[Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+[[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-1"></a>
 
@@ -229,7 +230,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+[Voltar às leituras](#leituras) · [[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-2"></a>
 
@@ -388,7 +389,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+[Voltar às leituras](#leituras) · [[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-3"></a>
 
@@ -746,7 +747,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+[Voltar às leituras](#leituras) · [[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 <a name="bloco-4"></a>
 
@@ -894,7 +895,7 @@ Selecione o título da aula para consultar os capítulos, os materiais de apoio 
 
 </details>
 
-[Voltar às leituras](#leituras) · [Início](#vmac) · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
+[Voltar às leituras](#leituras) · [[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki) 
 
 
 Material revisado em 12/2016 com auxílio de ferramentas de IA.
