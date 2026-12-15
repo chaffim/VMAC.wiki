@@ -27,7 +27,7 @@
 
 ### Recursos de implementação e pesquisa
 
-[OpenCV](https://docs.opencv.org/) · [PyTorch](https://pytorch.org/docs/stable/) · [Google Colab](https://colab.research.google.com/) · [CVF Open Access](https://openaccess.thecvf.com/) · [IA Wiki](https://ia.wiki.br/ · [arXiv — Visão Computacional](https://arxiv.org/list/cs.CV/recent))
+[OpenCV](https://docs.opencv.org/) · [PyTorch](https://pytorch.org/docs/stable/) · [Google Colab](https://colab.research.google.com/) · [IA Wiki](https://ia.wiki.br/) · [CVF Open Access](https://openaccess.thecvf.com/) · [arXiv — Visão Computacional](https://arxiv.org/list/cs.CV/recent)
 
 
 · [Preliminares do D2L](https://pt.d2l.ai/chapter_preliminaries/index.html)
