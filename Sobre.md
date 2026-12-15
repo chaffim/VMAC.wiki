@@ -30,10 +30,21 @@
 [OpenCV](https://docs.opencv.org/) · [PyTorch](https://pytorch.org/docs/stable/) · [Google Colab](https://colab.research.google.com/) · [IA Wiki](https://ia.wiki.br/) · [CVF Open Access](https://openaccess.thecvf.com/) · [arXiv — Visão Computacional](https://arxiv.org/list/cs.CV/recent)
 
 
-· [Preliminares do D2L](https://pt.d2l.ai/chapter_preliminaries/index.html)
+- **Análise de Imagens — *Notebook Python 3*  [[*.ipynb](https://github.com/chaffim/VMAC/blob/main/notebooks/vmac_ex01_analise_imag_v01.ipynb)] (legado de PDI para VMAC)**;
 
 
-· [Notebook legado PDI para VMAC - Análise de Imagens](https://github.com/chaffim/VMAC/blob/main/notebooks/vmac_ex01_analise_imag_v01.ipynb)
+- **Preliminares — *Dive into Deep Learning* (D2L)** (A. Zhang, Z. C. Lipton, M. Li e A. J. Smola:
+  - [ [Capítulo online em português](https://pt.d2l.ai/chapter_preliminaries/index.html) ] — [ [Índice geral de slides](https://pt.d2l.ai/slides/) ]
+  - [1 - Preliminares (Visão geral do capítulo) — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/index.pdf)
+  - [1.1 - Manipulação de Dados (`ndarray`) — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/ndarray.pdf)
+  - [1.2 - Pré-processamento de Dados (`pandas`) — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/pandas.pdf)
+  - [1.3 - Álgebra Linear — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/linear-algebra.pdf)
+  - [1.4 - Cálculo — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/calculus.pdf)
+  - [1.5 - Diferenciação Automática (`autograd`) — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/autograd.pdf)
+  - [1.6 - Probabilidade — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/probability.pdf)
+  - [1.7 - Documentação — Slides em PDF (PyTorch) | *Dive into Deep Learning*](https://pt.d2l.ai/slides/pytorch/chapter_preliminaries/lookup-api.pdf)
+
+
 
 ---
 
