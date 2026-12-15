@@ -1,3 +1,4 @@
+<a id="unb"></a>
 ![VMAC — Visão de Máquina e Aprendizagem Computacional](https://github.com/chaffim/VMAC/blob/main/logos/logo_VMAC_Prof_Marcus_Chaffim_web_256cores.png?raw=true)
 
 # VMAC
@@ -37,7 +38,7 @@
 ---
 
 
-[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
+[[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki)
 
 ### Questões de engenharia por bloco
 
@@ -57,7 +58,7 @@ Em VMAC, esse tipo de problema orienta o estudo da formação de imagens, da geo
 | [31–32](https://github.com/chaffim/VMAC/wiki/Leituras#bloco-4) | Explicabilidade, reprodutibilidade, vieses, transparência e defesa dos projetos | Em quais condições os resultados sustentam o uso do sistema? |
 
 
-[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
+[[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki)
 
 <a name="avaliacao"></a>
 
@@ -76,7 +77,7 @@ Em VMAC, esse tipo de problema orienta o estudo da formação de imagens, da geo
 Os miniprojetos e o projeto final podem ser individuais ou em dupla. As datas e as instruções de cada entrega serão divulgadas por meio da página da disciplina no moodle da UnB: **Aprender3** - <https://aprender3.unb.br/>.
 
 
-[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
+[[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki)
 
 <a name="projeto"></a>
 
@@ -98,6 +99,6 @@ Combine um método clássico ou geométrico com uma técnica de aprendizagem pro
 
 ---
 
-[WikiHome](https://github.com/chaffim/VMAC/wiki) · [Início](#vmac)
+[[ ↑ Topo ](#unb)] · [WikiHome](https://github.com/chaffim/VMAC/wiki)
 
 Material revisado em 12/2016 com auxílio de ferramentas de IA.
