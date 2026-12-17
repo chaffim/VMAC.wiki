@@ -23,7 +23,6 @@
 
 **Tema:** VISÃO DE MÁQUINA E APRENDIZAGEM COMPUTACIONAL (VMAC)
 
-[SIGAA - Disciplinas do Docente](https://sigaa.unb.br/sigaa/public/docente/disciplinas.jsf?siape=1901903) | [Disciplinas optativas da Engenharia Eletrônica](https://eletronica.unb.br/disciplinas-optativas-da-eletronica/)
 
 **PLANO DE ENSINO** (CURSO MINISTRADO EM MODALIDADE PRESENCIAL)
 
